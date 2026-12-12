@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 716 256" role="img" aria-label="Xion">
+  <style>
+    .text { stroke: #1d1b2e; fill: none; stroke-width: 36; stroke-linecap: round; stroke-linejoin: round }
+    .dot { fill: #1d1b2e }
+    @media (prefers-color-scheme: dark) { .text { stroke: #f3f1ff } .dot { fill: #f3f1ff } }
+  </style>
+  <path d="M34 46 L116 128 L34 210" fill="none" stroke="#ff6b4a" stroke-width="40" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#7b6cf0" shape-rendering="crispEdges">
+    <rect x="210" y="38" width="60" height="20"/>
+    <rect x="190" y="58" width="60" height="20"/>
+    <rect x="170" y="78" width="60" height="20"/>
+    <rect x="150" y="98" width="60" height="20"/>
+    <rect x="130" y="118" width="60" height="20"/>
+    <rect x="150" y="138" width="60" height="20"/>
+    <rect x="170" y="158" width="60" height="20"/>
+    <rect x="190" y="178" width="60" height="20"/>
+    <rect x="210" y="198" width="60" height="20"/>
+  </g>
+  <g class="text" transform="translate(22 0)">
+    <path d="M312 104 V200"/>
+    <circle cx="428" cy="152" r="50"/>
+    <path d="M544 200 V104 M544 152 A48 48 0 0 1 640 152 V200"/>
+  </g>
+  <circle class="dot" cx="334" cy="50" r="21"/>
+</svg>

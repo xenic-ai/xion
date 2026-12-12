@@ -1,0 +1,122 @@
+[
+  {
+    "long_enough": false,
+    "rust_us": 0.24,
+    "task": "add",
+    "wat_us": 0.24
+  },
+  {
+    "long_enough": true,
+    "rust_us": 1120.021,
+    "task": "balanced",
+    "wat_us": 978.7710000000001
+  },
+  {
+    "long_enough": true,
+    "rust_us": 61.050000000000004,
+    "task": "caesar",
+    "wat_us": 46.449999999999996
+  },
+  {
+    "long_enough": false,
+    "rust_us": 0.19999999999999998,
+    "task": "collatz",
+    "wat_us": 0.19
+  },
+  {
+    "long_enough": true,
+    "rust_us": 258.95,
+    "task": "count_distinct",
+    "wat_us": 195.73999999999998
+  },
+  {
+    "long_enough": true,
+    "rust_us": 29.14,
+    "task": "count_primes",
+    "wat_us": 42.96
+  },
+  {
+    "long_enough": true,
+    "rust_us": 73.66,
+    "task": "count_words",
+    "wat_us": 37.459999999999994
+  },
+  {
+    "long_enough": true,
+    "rust_us": 46.58,
+    "task": "crc32",
+    "wat_us": 46.31
+  },
+  {
+    "long_enough": true,
+    "rust_us": 112.92,
+    "task": "edit_distance",
+    "wat_us": 74.8
+  },
+  {
+    "long_enough": true,
+    "rust_us": 822.211,
+    "task": "evaluate",
+    "wat_us": 553.1909999999999
+  },
+  {
+    "long_enough": false,
+    "rust_us": 0.19999999999999998,
+    "task": "fibonacci",
+    "wat_us": 0.19999999999999998
+  },
+  {
+    "long_enough": true,
+    "rust_us": 2697.073,
+    "task": "inversions",
+    "wat_us": 1043.0210000000002
+  },
+  {
+    "long_enough": false,
+    "rust_us": 0.75,
+    "task": "is_prime",
+    "wat_us": 0.44
+  },
+  {
+    "long_enough": true,
+    "rust_us": 1832.882,
+    "task": "longest_increasing",
+    "wat_us": 2406.9429999999998
+  },
+  {
+    "long_enough": true,
+    "rust_us": 40.88,
+    "task": "max_subarray",
+    "wat_us": 57.660000000000004
+  },
+  {
+    "long_enough": true,
+    "rust_us": 1013.101,
+    "task": "palindrome",
+    "wat_us": 50.701
+  },
+  {
+    "long_enough": false,
+    "rust_us": 0.21,
+    "task": "parse_number",
+    "wat_us": 0.22
+  },
+  {
+    "long_enough": true,
+    "rust_us": 30.14,
+    "task": "reverse_text",
+    "wat_us": 24.26
+  },
+  {
+    "long_enough": true,
+    "rust_us": 590.63,
+    "task": "sort_list",
+    "wat_us": 600.96
+  },
+  {
+    "long_enough": true,
+    "rust_us": 9.79,
+    "task": "sum_list",
+    "wat_us": 9.700000000000001
+  }
+]

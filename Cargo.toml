@@ -1,0 +1,20 @@
+[package]
+name = "xion"
+version = "0.1.0"
+edition = "2024"
+description = "An experimental programming language whose compiler is an LLM"
+
+[dependencies]
+anyhow = "1"
+getrandom = "0.3"
+libc = "0.2.191"
+serde_json = "1"
+sha2 = "0.10"
+wasmtime = "49"
+wat = "1"
+
+[profile.dev]
+opt-level = 1
+
+[profile.release]
+strip = true

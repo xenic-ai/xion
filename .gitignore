@@ -1,0 +1,14 @@
+# Rust
+target/
+
+# Programs made by `xion compile`. The *.lock.wat files should stay in the repository.
+/examples/*/main
+*.wasm
+*.tmp
+
+# Editors and systems
+*.swp
+*~
+.idea/
+.vscode/
+.DS_Store
