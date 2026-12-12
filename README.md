@@ -257,3 +257,7 @@ revolution.
 - **The programs are small and well known.** They are single functions of the kind found in many textbooks. Larger programs with unusual
   logic may go very differently.
 - **Nobody is going to read this bytecode.** `sort_list` alone is 322 lines long, so the tests are the only safety net.
+
+## License
+
+Xion is open source, under the [MIT license](LICENSE).
