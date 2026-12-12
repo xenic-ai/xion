@@ -1,0 +1,3 @@
+# Written by the LLM, so GitHub hides them in diffs and leaves them out of the language statistics.
+*.lock.wat linguist-generated
+experiment/out/** linguist-generated
