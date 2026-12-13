@@ -6,7 +6,7 @@ license = "MIT"
 description = "An experimental programming language whose compiler is an LLM"
 repository="https://github.com/xenic-ai/xion"
 keywords=["programming", "lang", "ai", "llm"]
-categories=["compiler", "language", "llm"]
+categories=["compiler", "wasm"]
 
 
 [dependencies]
