@@ -4,6 +4,10 @@ version = "0.1.0"
 edition = "2024"
 license = "MIT"
 description = "An experimental programming language whose compiler is an LLM"
+repository="https://github.com/xenic-ai/xion"
+keywords=["programming", "lang", "ai", "llm"]
+categories=["compiler", "language", "llm"]
+
 
 [dependencies]
 anyhow = "1"
